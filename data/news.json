@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-11-27-dev-log-solo-queues-duos-and-that-shield",
+    "date": "2026-11-27",
+    "date_label": "27 NOV.\n2026",
+    "category": "maj",
+    "tag": "DEV LOG",
+    "title": "Mode Duo, file d'attente solo et retour sur le bouclier",
+    "summary": "Les développeurs allongent légèrement les temps d'attente sur Lockdown TV Station et Farm pour faciliter le matchmaking solo. La saison 8 introduira un mode Duo, d'abord sur la nouvelle carte TV Station: Lab puis en Forbidden Zone, aux côtés d'une autre carte inédite, Bay Area. L'équipe précise aussi que le bouclier aperçu dans le trailer appartient à un ennemi spécifique et ne sera pas utilisable par les joueurs, tandis qu'un rééquilibrage de l'armure T5 reste à l'étude.",
+    "source_label": "annonce officielle Steam",
+    "source_url": "https://store.steampowered.com/news/app/2073620/view/706663802535413366"
+  },
+  {
     "id": "2026-11-26-nominate-arena-breakout-infinite-for-the",
     "date": "2026-11-26",
     "date_label": "26 NOV.\n2026",
