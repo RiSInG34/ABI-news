@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-04-dev-log-the-test-server-is-live",
+    "date": "2026-12-04",
+    "date_label": "4 DÉC.\n2026",
+    "category": "maj",
+    "tag": "SERVEUR TEST",
+    "title": "Le serveur de test S8 ouvre ses portes",
+    "summary": "Le serveur de test de la saison 8 est désormais accessible, avec plusieurs nouveautés à l'essai. Au programme : l'arrivée du mode Duo sur TV Station Lab, des motos exploitables sur Northridge et Valley pour se déplacer plus vite, et un système de recul entièrement revu avec un pattern propre à chaque arme. Les développeurs ajustent aussi les temps d'attente du matchmaking solo sur Lockdown TV Station et Farm pour favoriser la formation d'équipes.",
+    "source_label": "annonce officielle Steam",
+    "source_url": "https://store.steampowered.com/news/app/2073620/view/706664437252097164"
+  },
+  {
     "id": "2026-11-27-dev-log-solo-queues-duos-and-that-shield",
     "date": "2026-11-27",
     "date_label": "27 NOV.\n2026",
